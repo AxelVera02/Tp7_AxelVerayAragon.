@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialHub - Comentarios</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">SocialHub</h1>
+            <button class="menu-toggle" id="menuToggle">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="social_media.html">Multimedia</a></li>
+                <li><a href="social_comentario.html" class="active">Comentarios</a></li>
+                <li><a href="social_noticias.html">Noticias</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <h2 class="page-title">Comentarios</h2>
+
+        <!-- Comentario 1 -->
+        <div class="post-card comment-card">
+            <div class="comment-header">
+                <div class="avatar avatar-purple">JD</div>
+                <div class="comment-info">
+                    <h3 class="comment-author">Juan Díaz</h3>
+                    <p class="comment-time">Hace 2 horas</p>
+                </div>
+            </div>
+            <div class="post-content">
+                <p class="comment-text">¡Excelente proyecto! Me encanta cómo está estructurado el código y la interfaz es muy intuitiva. Definitivamente voy a usar esto como referencia para mis futuros proyectos.</p>
+                <button class="like-btn" data-item="comment1" data-count="87">
+                    <span class="heart-icon">♥</span>
+                    <span class="like-count">87</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Comentario 2 -->
+        <div class="post-card comment-card">
+            <div class="comment-header">
+                <div class="avatar avatar-blue">MR</div>
+                <div class="comment-info">
+                    <h3 class="comment-author">María Rodríguez</h3>
+                    <p class="comment-time">Hace 5 horas</p>
+                </div>
+            </div>
+            <div class="post-content">
+                <p class="comment-text">Me parece fascinante cómo la tecnología está revolucionando la forma en que nos comunicamos. Las redes sociales han cambiado completamente nuestra manera de interactuar.</p>
+                <button class="like-btn" data-item="comment2" data-count="143">
+                    <span class="heart-icon">♥</span>
+                    <span class="like-count">143</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Comentario 3 -->
+        <div class="post-card comment-card">
+            <div class="comment-header">
+                <div class="avatar avatar-green">CG</div>
+                <div class="comment-info">
+                    <h3 class="comment-author">Carlos Gómez</h3>
+                    <p class="comment-time">Hace 1 día</p>
+                </div>
+            </div>
+            <div class="post-content">
+                <p class="comment-text">¿Alguien más está aprendiendo desarrollo web? Me encantaría conectar con otros desarrolladores y compartir experiencias. Estoy trabajando en varios proyectos interesantes.</p>
+                <button class="like-btn" data-item="comment3" data-count="256">
+                    <span class="heart-icon">♥</span>
+                    <span class="like-count">256</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Sección de Comentarios Nuevos -->
+        <div class="comment-section">
+            <h3 class="comment-section-title">💬 Agregar Tu Comentario</h3>
+            
+            <form class="comment-form" data-post-id="comentarios-page">
+                <div class="form-group">
+                    <label for="comment-name">Tu Nombre:</label>
+                    <input type="text" id="comment-name" class="form-input comment-name" placeholder="Escribe tu nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="comment-text">Tu Comentario:</label>
+                    <textarea id="comment-text" class="form-textarea comment-text" placeholder="Comparte tu opinión sobre cualquier tema..." required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Publicar Comentario</button>
+            </form>
+            
+            <h4 class="comment-section-title">Comentarios de la Comunidad</h4>
+            <div class="comments-list" id="comments-comentarios-page"></div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p><span class="copyright-symbol">©</span> 2025 Axel Vera y Aragón - Todos los derechos reservados</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

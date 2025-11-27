@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialHub - Inicio</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">SocialHub</h1>
+            <button class="menu-toggle" id="menuToggle">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="active">Inicio</a></li>
+                <li><a href="social_media.html">Multimedia</a></li>
+                <li><a href="social_comentario.html">Comentarios</a></li>
+                <li><a href="social_noticias.html">Noticias</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Modal de Bienvenida -->
+    <div class="welcome-modal" id="welcomeModal">
+        <div class="welcome-content">
+            <h2>¡Bienvenido a SocialHub!</h2>
+            <p>Para comenzar, por favor ingresa tus datos:</p>
+            
+            <form id="welcomeForm">
+                <div class="form-group">
+                    <label for="user-name">Nombre:</label>
+                    <input type="text" id="user-name" class="form-input" placeholder="Tu nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="user-lastname">Apellido:</label>
+                    <input type="text" id="user-lastname" class="form-input" placeholder="Tu apellido" required>
+                </div>
+                <button type="submit" class="submit-btn" style="width: 100%;">Continuar</button>
+            </form>
+        </div>
+    </div>
+
+    <main class="main-content">
+        <!-- Mensaje de Bienvenida Personalizado -->
+        <div class="welcome-message" id="welcomeMessage"></div>
+
+        <div class="hero-section">
+            <h2 class="hero-title">Bienvenido a SocialHub</h2>
+            <p class="hero-subtitle">Tu espacio para compartir y conectar</p>
+        </div>
+
+        <div class="cards-container">
+            <div class="card" onclick="window.location.href='social_media.html'">
+                <div class="card-icon multimedia-icon">📷</div>
+                <h3 class="card-title">Multimedia</h3>
+                <p class="card-description">Videos, imágenes y audio</p>
+            </div>
+
+            <div class="card" onclick="window.location.href='social_comentario.html'">
+                <div class="card-icon comentarios-icon">💬</div>
+                <h3 class="card-title">Comentarios</h3>
+                <p class="card-description">Comparte tus opiniones</p>
+            </div>
+
+            <div class="card" onclick="window.location.href='social_noticias.html'">
+                <div class="card-icon noticias-icon">📰</div>
+                <h3 class="card-title">Noticias</h3>
+                <p class="card-description">Últimas actualizaciones</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p><span class="copyright-symbol">©</span> 2025 Axel Vera y Aragón - Todos los derechos reservados</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialHub - Noticias</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">SocialHub</h1>
+            <button class="menu-toggle" id="menuToggle">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="social_media.html">Multimedia</a></li>
+                <li><a href="social_comentario.html">Comentarios</a></li>
+                <li><a href="social_noticias.html" class="active">Noticias</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <h2 class="page-title">Noticias</h2>
+
+        <!-- Noticia 1 -->
+        <div class="post-card news-card">
+            <div class="news-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+            <div class="post-content">
+                <span class="news-category category-tech">TECNOLOGÍA</span>
+                <h3 class="post-title">Inteligencia Artificial: El Futuro de la Programación</h3>
+                <p class="post-description">Las herramientas de IA están transformando la manera en que los desarrolladores escriben código. Descubre cómo estas tecnologías están mejorando la productividad y creatividad en el desarrollo de software.</p>
+                <div class="news-footer">
+                    <span class="news-time">Publicado hace 3 horas</span>
+                    <button class="like-btn" data-item="news1" data-count="1245">
+                        <span class="heart-icon">♥</span>
+                        <span class="like-count">1245</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Noticia 2 -->
+        <div class="post-card news-card">
+            <div class="news-image" style="background: linear-gradient(135deg, #0093E9 0%, #80D0C7 100%);"></div>
+            <div class="post-content">
+                <span class="news-category category-education">EDUCACIÓN</span>
+                <h3 class="post-title">Nuevas Plataformas de Aprendizaje Online</h3>
+                <p class="post-description">El aprendizaje en línea continúa creciendo con plataformas innovadoras que ofrecen cursos interactivos y certificaciones reconocidas mundialmente. Conoce las mejores opciones para tu desarrollo profesional.</p>
+                <div class="news-footer">
+                    <span class="news-time">Publicado hace 1 día</span>
+                    <button class="like-btn" data-item="news2" data-count="892">
+                        <span class="heart-icon">♥</span>
+                        <span class="like-count">892</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Noticia 3 -->
+        <div class="post-card news-card">
+            <div class="news-image" style="background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);"></div>
+            <div class="post-content">
+                <span class="news-category category-innovation">INNOVACIÓN</span>
+                <h3 class="post-title">Desarrollo Web: Tendencias para 2025</h3>
+                <p class="post-description">Frameworks modernos, diseño responsivo avanzado y nuevas técnicas de optimización marcan el camino del desarrollo web. Explora las tecnologías que dominarán el próximo año.</p>
+                <div class="news-footer">
+                    <span class="news-time">Publicado hace 2 días</span>
+                    <button class="like-btn" data-item="news3" data-count="1567">
+                        <span class="heart-icon">♥</span>
+                        <span class="like-count">1567</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Sección de Comentarios -->
+        <div class="comment-section">
+            <h3 class="comment-section-title">💬 Comentarios</h3>
+            
+            <form class="comment-form" data-post-id="noticias-page">
+                <div class="form-group">
+                    <label for="comment-name">Tu Nombre:</label>
+                    <input type="text" id="comment-name" class="form-input comment-name" placeholder="Escribe tu nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="comment-text">Tu Comentario:</label>
+                    <textarea id="comment-text" class="form-textarea comment-text" placeholder="Comparte tu opinión..." required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Publicar Comentario</button>
+            </form>
+            
+            <div class="comments-list" id="comments-noticias-page"></div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p><span class="copyright-symbol">©</span> 2025 Axel Vera y Aragón - Todos los derechos reservados</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

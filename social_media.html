@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialHub - Multimedia</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">SocialHub</h1>
+            <button class="menu-toggle" id="menuToggle">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="social_media.html" class="active">Multimedia</a></li>
+                <li><a href="social_comentario.html">Comentarios</a></li>
+                <li><a href="social_noticias.html">Noticias</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <h2 class="page-title">Multimedia</h2>
+
+        <!-- Video -->
+        <div class="post-card">
+            <div class="media-container">
+                <video controls class="media-video">
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+            </div>
+            <div class="post-content">
+                <h3 class="post-title">Video: Tutorial de Programación</h3>
+                <p class="post-description">Aprende los fundamentos del desarrollo web en este tutorial completo.</p>
+                <button class="like-btn" data-item="video1" data-count="245">
+                    <span class="heart-icon">♥</span>
+                    <span class="like-count">245</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Imagen -->
+        <div class="post-card">
+            <div class="media-container">
+                <img src="https://picsum.photos/800/450" alt="Paisaje Natural" class="media-image">
+            </div>
+            <div class="post-content">
+                <h3 class="post-title">Imagen: Paisaje Natural</h3>
+                <p class="post-description">Una hermosa fotografía de las montañas al atardecer.</p>
+                <button class="like-btn" data-item="image1" data-count="532">
+                    <span class="heart-icon">♥</span>
+                    <span class="like-count">532</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Audio -->
+        <div class="post-card">
+            <div class="media-container">
+                <audio controls class="media-audio">
+                    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                    Tu navegador no soporta el elemento de audio.
+                </audio>
+            </div>
+            <div class="post-content">
+                <h3 class="post-title">Audio: Podcast de Tecnología</h3>
+                <p class="post-description">Episodio sobre las últimas tendencias en inteligencia artificial.</p>
+                <button class="like-btn" data-item="audio1" data-count="189">
+                    <span class="heart-icon">♥</span>
+                    <span class="like-count">189</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Sección de Comentarios -->
+        <div class="comment-section">
+            <h3 class="comment-section-title">💬 Comentarios</h3>
+            
+            <form class="comment-form" data-post-id="media-page">
+                <div class="form-group">
+                    <label for="comment-name">Tu Nombre:</label>
+                    <input type="text" id="comment-name" class="form-input comment-name" placeholder="Escribe tu nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="comment-text">Tu Comentario:</label>
+                    <textarea id="comment-text" class="form-textarea comment-text" placeholder="Comparte tu opinión..." required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Publicar Comentario</button>
+            </form>
+            
+            <div class="comments-list" id="comments-media-page"></div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p><span class="copyright-symbol">©</span> 2025 Axel Vera y Aragón - Todos los derechos reservados</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
